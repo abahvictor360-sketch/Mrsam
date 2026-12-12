@@ -1,11 +1,11 @@
 // ===== Edit your wedding details here =====
 const CONFIG = {
   couple: 'Samuel & Ifuemi',
-  weddingDate: '2027-08-14T10:00:00+01:00', // ceremony start (Lagos time)
+  weddingDate: '2027-03-13T10:00:00+01:00', // ceremony start (Lagos time)
   whatsapp: '2348000000000',                  // RSVP number, international format, no +
   events: {
-    ceremony:  { title: 'Samuel & Ifuemi — White Wedding', start: '2027-08-14T10:00:00+01:00', end: '2027-08-14T12:00:00+01:00', location: 'Holy Trinity Cathedral, 12 Marina Road, Lagos Island, Lagos' },
-    reception: { title: 'Samuel & Ifuemi — Reception',     start: '2027-08-14T13:00:00+01:00', end: '2027-08-14T18:00:00+01:00', location: 'The Grand Pavilion, 5 Admiralty Way, Lekki Phase 1, Lagos' },
+    ceremony:  { title: 'Samuel & Ifuemi — White Wedding', start: '2027-03-13T10:00:00+01:00', end: '2027-03-13T12:00:00+01:00', location: 'Holy Trinity Cathedral, 12 Marina Road, Lagos Island, Lagos' },
+    reception: { title: 'Samuel & Ifuemi — Reception',     start: '2027-03-13T13:00:00+01:00', end: '2027-03-13T18:00:00+01:00', location: 'The Grand Pavilion, 5 Admiralty Way, Lekki Phase 1, Lagos' },
   },
 };
 
