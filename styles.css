@@ -156,8 +156,6 @@ img{display:block;width:100%}
 .footer{text-align:center;padding:60px 20px 90px;background:var(--mocha-dk);color:var(--ivory)}
 .footer .script{font-size:46px;color:var(--ivory)}
 .footer .eyebrow{color:var(--champ)}
-.brand{margin-top:26px;font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--champ-lt)}
-.brand strong{color:var(--champ)}
 
 /* reveal animation */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s ease}
@@ -224,3 +222,12 @@ img{display:block;width:100%}
   .gold-frame.wide{max-width:780px}
   .music-btn{right:28px;bottom:28px}
 }
+
+/* ================= No motion effects ================= */
+html{scroll-behavior:auto}
+.reveal,.reveal.in{opacity:1;transform:none;transition:none}
+.letter.reveal:nth-of-type(1){transform:rotate(-1.2deg)} .letter.reveal:nth-of-type(2){transform:rotate(1deg)}
+.hero-img{animation:none;transform:none}
+.seal{animation:none}
+.scroll-cue{animation:none}
+.gallery figure,.gallery figure.active{opacity:1;transform:none;transition:none}
