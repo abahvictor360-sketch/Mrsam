@@ -123,8 +123,8 @@ img{display:block;width:100%}
 .card-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 
 /* swatches */
-.swatches{display:flex;justify-content:center;gap:22px;margin:24px 0 18px}
-.swatches span{display:block;width:64px;height:110px;clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);box-shadow:0 10px 20px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.15)}
+.swatches{display:flex;justify-content:center;gap:14px;margin:24px 0 18px}
+.swatches span{display:block;width:62px;height:110px;clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);box-shadow:0 10px 20px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.15)}
 .swatches small{display:block;margin-top:10px;font-family:var(--sans);font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
 
 /* timeline */
