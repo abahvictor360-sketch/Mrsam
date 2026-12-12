@@ -1,11 +1,11 @@
 // ===== Edit your wedding details here =====
 const CONFIG = {
-  couple: 'Samuel & Adaeze',
+  couple: 'Samuel & Ifuemi',
   weddingDate: '2027-08-14T10:00:00+01:00', // ceremony start (Lagos time)
   whatsapp: '2348000000000',                  // RSVP number, international format, no +
   events: {
-    ceremony:  { title: 'Samuel & Adaeze — White Wedding', start: '2027-08-14T10:00:00+01:00', end: '2027-08-14T12:00:00+01:00', location: 'Holy Trinity Cathedral, 12 Marina Road, Lagos Island, Lagos' },
-    reception: { title: 'Samuel & Adaeze — Reception',     start: '2027-08-14T13:00:00+01:00', end: '2027-08-14T18:00:00+01:00', location: 'The Grand Pavilion, 5 Admiralty Way, Lekki Phase 1, Lagos' },
+    ceremony:  { title: 'Samuel & Ifuemi — White Wedding', start: '2027-08-14T10:00:00+01:00', end: '2027-08-14T12:00:00+01:00', location: 'Holy Trinity Cathedral, 12 Marina Road, Lagos Island, Lagos' },
+    reception: { title: 'Samuel & Ifuemi — Reception',     start: '2027-08-14T13:00:00+01:00', end: '2027-08-14T18:00:00+01:00', location: 'The Grand Pavilion, 5 Admiralty Way, Lekki Phase 1, Lagos' },
   },
 };
 
@@ -45,10 +45,10 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     canvas.width = r.width * dpr; canvas.height = r.height * dpr;
     ctx.scale(dpr, dpr);
     const g = ctx.createLinearGradient(0, 0, r.width, r.height);
-    g.addColorStop(0, '#f3dba4'); g.addColorStop(.45, '#c99a4c'); g.addColorStop(.7, '#f0d39a'); g.addColorStop(1, '#a87a33');
+    g.addColorStop(0, '#efdcc2'); g.addColorStop(.45, '#c9a57e'); g.addColorStop(.7, '#ead6b8'); g.addColorStop(1, '#a9845c');
     ctx.fillStyle = g; ctx.fillRect(0, 0, r.width, r.height);
     for (let i = 0; i < 400; i++) { ctx.fillStyle = `rgba(255,255,255,${Math.random() * .25})`; ctx.fillRect(Math.random() * r.width, Math.random() * r.height, 1.5, 1.5); }
-    ctx.fillStyle = '#5a3d12'; ctx.textAlign = 'center';
+    ctx.fillStyle = '#4a2c22'; ctx.textAlign = 'center';
     ctx.font = '600 11px Montserrat, sans-serif';
     ctx.fillText('S C R A T C H   T O   R E V E A L', r.width / 2, r.height / 2 + 4);
     ctx.globalCompositeOperation = 'destination-out';
