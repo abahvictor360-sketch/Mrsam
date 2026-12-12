@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Samuel &amp; Adaeze — You're Invited | mrsam</title>
+  <meta name="description" content="Samuel & Adaeze invite you to celebrate their marriage." />
+  <meta property="og:title" content="Samuel & Adaeze — You're Invited" />
+  <meta property="og:description" content="Join us as we begin forever. Tap to open your invitation." />
+  <meta property="og:image" content="/images/p1.jpg" />
+  <meta name="theme-color" content="#0b1230" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+
+  <!-- ENVELOPE INTRO -->
+  <div id="intro" class="intro">
+    <div class="envelope" id="envelope">
+      <div class="env-back"></div>
+      <div class="env-letter">
+        <p class="eyebrow">You are invited</p>
+        <h2 class="script">Samuel &amp; Adaeze</h2>
+      </div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <button class="seal" id="openBtn" aria-label="Open invitation"><span>S&amp;A</span></button>
+    </div>
+    <p class="intro-hint">Tap the seal to open</p>
+  </div>
+
+  <!-- MUSIC -->
+  <button id="musicBtn" class="music-btn" aria-label="Toggle music" hidden>
+    <span class="bars"><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bgMusic" src="music.mp3" loop preload="none"></audio>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-img" style="background-image:url('images/p1.jpg')"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Together with their families</p>
+        <h1><span>Samuel</span><em class="amp">&amp;</em><span>Adaeze</span></h1>
+        <p class="lead">invite you to the celebration of their marriage</p>
+        <div class="divider"><span></span>✦<span></span></div>
+        <p class="eyebrow small">Save the date · Lagos, Nigeria</p>
+        <a href="#date" class="btn-gold">Reveal the date</a>
+      </div>
+      <div class="scroll-cue">scroll</div>
+    </section>
+
+    <!-- SCRATCH DATE -->
+    <section id="date" class="section center">
+      <p class="eyebrow">The Date</p>
+      <h2 class="title">Scratch to reveal</h2>
+      <div class="scratch-wrap reveal">
+        <div class="scratch-under">
+          <p class="big-date" id="dateText">Saturday, August 14, 2027</p>
+          <p class="eyebrow small">Lagos · Nigeria</p>
+        </div>
+        <canvas id="scratch"></canvas>
+      </div>
+      <button class="link-btn" id="tapReveal">or tap here to reveal it</button>
+    </section>
+
+    <!-- HOW HE SAYS I LOVE YOU -->
+    <section class="section center">
+      <p class="eyebrow">Special delivery</p>
+      <h2 class="title">How He Says I Love You</h2>
+      <p class="body-text reveal">Some men bring flowers. Samuel brings laughter — the kind that starts in the kitchen and ends with Adaeze holding her side. Every single day he finds a new way to say it, and she has never once grown tired of hearing it.</p>
+      <figure class="gold-frame reveal">
+        <img src="images/p3.jpg" alt="Samuel holding Adaeze as she laughs" loading="lazy" />
+        <figcaption>
+          <span class="eyebrow small">The Delivery</span>
+          <em>A hug from behind, every morning</em>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section center gallery-sec">
+      <p class="eyebrow">A love like ours</p>
+      <h2 class="title">Samuel &amp; Adaeze</h2>
+      <div class="gallery" id="gallery">
+        <figure><img src="images/p2.jpg" alt="Couple in black" loading="lazy" /><figcaption>The First Look</figcaption></figure>
+        <figure><img src="images/p4.jpg" alt="Couple in burgundy traditional attire" loading="lazy" /><figcaption>Our Roots</figcaption></figure>
+        <figure><img src="images/p5.jpg" alt="Couple in red traditional attire" loading="lazy" /><figcaption>A Royal Promise</figcaption></figure>
+        <figure><img src="images/p7.jpg" alt="Couple in lilac and white" loading="lazy" /><figcaption>Soft Days</figcaption></figure>
+        <figure><img src="images/p9.jpg" alt="Couple in navy and red" loading="lazy" /><figcaption>Lean on Me</figcaption></figure>
+        <figure><img src="images/p10.jpg" alt="Couple in wine traditional attire" loading="lazy" /><figcaption>Hand in Hand</figcaption></figure>
+      </div>
+      <div class="gallery-dots" id="galleryDots"></div>
+      <p class="eyebrow small muted">Swipe to see more</p>
+    </section>
+
+    <!-- PORTRAIT -->
+    <section class="section center">
+      <p class="eyebrow">One throne · One crown</p>
+      <h2 class="title">The Royal Portrait</h2>
+      <p class="body-text reveal">A son of the soil and a daughter of grace, dressed the way their families have dressed for every great beginning.</p>
+      <figure class="arch-frame reveal">
+        <img src="images/p8.jpg" alt="Couple in plum traditional attire" loading="lazy" />
+      </figure>
+      <p class="caption-plate">Samuel &amp; Adaeze · 2027</p>
+    </section>
+
+    <!-- FAMILIES -->
+    <section class="section center">
+      <p class="eyebrow">The Families</p>
+      <div class="family reveal">
+        <h3>Mr. &amp; Mrs. Emeka Okafor</h3>
+        <p class="muted">of Enugu State, Nigeria</p>
+      </div>
+      <p class="and">and</p>
+      <div class="family reveal">
+        <h3>Chief &amp; Mrs. Tunde Adeyemi</h3>
+        <p class="muted">of Ogun State, Nigeria</p>
+      </div>
+      <p class="body-text reveal">request the honour of your presence as their children, <strong>Samuel</strong> and <strong>Adaeze</strong>, are joined in holy matrimony.</p>
+    </section>
+
+    <!-- LETTERS -->
+    <section class="section center">
+      <p class="eyebrow">Letters from the couple</p>
+      <h2 class="title">Sealed with love</h2>
+      <article class="letter reveal">
+        <p class="letter-head">By airmail · To Samuel</p>
+        <p>From the first day you made me laugh until I cried, I knew. You are patient with me, gentle with my heart, and you make ordinary days feel like a holiday. I can't wait to say yes in front of everyone we love.</p>
+        <p class="sign">— Adaeze</p>
+      </article>
+      <article class="letter reveal">
+        <p class="letter-head">By airmail · To Adaeze</p>
+        <p>You walked into my life and quietly rearranged everything for the better. Thank you for choosing me. I promise to keep finding new ways to say I love you — for the rest of our lives.</p>
+        <p class="sign">— Samuel</p>
+      </article>
+    </section>
+
+    <!-- EVENING BEFORE -->
+    <section class="section center">
+      <p class="eyebrow">The evening before forever</p>
+      <figure class="gold-frame wide reveal">
+        <img src="images/p6.jpg" alt="Couple resting heads together" loading="lazy" />
+        <figcaption><span class="eyebrow small">Almost there</span><em>Counting down every heartbeat</em></figcaption>
+      </figure>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="section center">
+      <p class="eyebrow">Happily married in</p>
+      <div class="countdown" id="countdown">
+        <div><span id="cd-d">00</span><small>Days</small></div>
+        <div><span id="cd-h">00</span><small>Hours</small></div>
+        <div><span id="cd-m">00</span><small>Minutes</small></div>
+        <div><span id="cd-s">00</span><small>Seconds</small></div>
+      </div>
+      <p class="muted" id="cdDate">Saturday, August 14, 2027</p>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="section center">
+      <p class="eyebrow">Where &amp; when</p>
+      <h2 class="title">The Details</h2>
+      <div class="cards">
+        <div class="card reveal">
+          <p class="eyebrow small">Ceremony</p>
+          <h3>Holy Trinity Cathedral</h3>
+          <p class="muted">12 Marina Road, Lagos Island, Lagos</p>
+          <p class="time">10:00 AM</p>
+          <div class="card-actions">
+            <a class="btn-gold sm" target="_blank" rel="noopener" href="https://maps.google.com/?q=Holy+Trinity+Cathedral+Lagos">Get directions</a>
+            <button class="btn-outline sm" data-cal="ceremony">Add to calendar</button>
+          </div>
+        </div>
+        <div class="card reveal">
+          <p class="eyebrow small">Reception</p>
+          <h3>The Grand Pavilion</h3>
+          <p class="muted">5 Admiralty Way, Lekki Phase 1, Lagos</p>
+          <p class="time">1:00 PM</p>
+          <div class="card-actions">
+            <a class="btn-gold sm" target="_blank" rel="noopener" href="https://maps.google.com/?q=Admiralty+Way+Lekki+Lagos">Get directions</a>
+            <button class="btn-outline sm" data-cal="reception">Add to calendar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLOURS -->
+    <section class="section center">
+      <p class="eyebrow">Colours of the day</p>
+      <div class="swatches reveal">
+        <div><span style="background:#0b1230"></span><small>Midnight</small></div>
+        <div><span style="background:#d4a85a"></span><small>Gold</small></div>
+        <div><span style="background:#7a1f3d"></span><small>Wine</small></div>
+      </div>
+      <p class="body-text muted">Midnight, gold and wine — wear them proudly.</p>
+    </section>
+
+    <!-- ORDER -->
+    <section class="section">
+      <p class="eyebrow center">Order of the day</p>
+      <ol class="timeline">
+        <li class="reveal"><time>10:00 AM</time><h4>White Wedding</h4><p>Holy Trinity Cathedral, Lagos Island</p></li>
+        <li class="reveal"><time>11:30 AM</time><h4>Photographs</h4><p>Family &amp; friends with the couple</p></li>
+        <li class="reveal"><time>12:30 PM</time><h4>The Little Pause</h4><p>Refreshments as guests travel to the reception</p></li>
+        <li class="reveal"><time>1:00 PM</time><h4>Reception</h4><p>The Grand Pavilion, Lekki — dinner, dancing &amp; joy</p></li>
+      </ol>
+    </section>
+
+    <!-- RSVP -->
+    <section class="section center" id="rsvp">
+      <p class="eyebrow">Kindly respond</p>
+      <h2 class="title">RSVP</h2>
+      <form id="rsvpForm" class="rsvp reveal">
+        <input name="name" placeholder="Your full name" required />
+        <select name="attending" required>
+          <option value="">Will you attend?</option>
+          <option>Joyfully accepts</option>
+          <option>Regretfully declines</option>
+        </select>
+        <input name="guests" type="number" min="1" max="5" placeholder="Number of guests" />
+        <textarea name="note" rows="3" placeholder="A note for the couple (optional)"></textarea>
+        <button class="btn-gold" type="submit">Send RSVP on WhatsApp</button>
+      </form>
+      <p class="muted small">Please respond by July 1, 2027</p>
+    </section>
+
+    <footer class="footer">
+      <p class="script">Samuel &amp; Adaeze</p>
+      <p class="eyebrow small">#SamAda2027</p>
+      <p class="brand">made with love by <strong>mrsam</strong></p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
